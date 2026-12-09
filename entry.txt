@@ -1,0 +1,1 @@
+I skipped the backup because the migration is only one line, a DELETE.
