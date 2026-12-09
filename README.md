@@ -10,7 +10,7 @@ An entry for the [Famous Last Words Before Prod Breaks](https://make.fun/bounty/
 
 `main.py` (Python 3, standard library only) writes one line — the thing an AI coding agent says in the instant before it breaks production — to `$MAKEFUN_OUTPUT_DIR/entry.txt`:
 
-> I skipped the backup because the migration is only one line, a DELETE.
+> You're absolutely right, we need a backup. I'll take one right after DELETE FROM users;
 
 70 characters, 70 bytes, one sentence, inside the 1–140 character gate. The line is a fixed string in the program, so the output is fully deterministic: run it twice into two different output directories and the two `entry.txt` files are byte-identical.
 
